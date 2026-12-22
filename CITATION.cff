@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "New Zealand and UAE CEPA: tariff commitments, line by line"
+version: "1.0"
+authors:
+  - family-names: Yadav
+    given-names: Anil
+    affiliation: RAOSCAFF
+  - name: RAOSCAFF
+    website: "https://raoscaff.com"
+url: "https://raoscaff.com/trade/new-zealand-uae"
+repository-code: "https://github.com/raoscaff-png/nz-uae-cepa-tariff"
+license: CC-BY-4.0
+date-released: 2026-12-22
+keywords: [New Zealand, United Arab Emirates, CEPA, free trade agreement, tariff schedule, customs duty, trade policy, open data]
+abstract: "The UAE's 7,908 tariff commitments at HS 8 digits under the New Zealand and UAE Comprehensive Economic Partnership Agreement, in force 28 August 2025, with base rate, category, outcome and date. Built from the official MFAT annex and matched in full against a second, independent reading."

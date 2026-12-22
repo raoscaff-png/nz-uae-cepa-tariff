@@ -1,0 +1,14 @@
+unchanged: exit 0 | 0 failure(s); UAE rows 7908
+line dropped: exit 1 | FAIL 7907 rows, expected 7908
+duplicate line: exit 1 | FAIL 7909 rows, expected 7908
+two lines swapped: exit 1 | FAIL 01023900: duplicate or out of order after 01029000
+7-digit HS code: exit 1 | FAIL '0101210': HS code is not 8 digits
+empty description: exit 1 | FAIL 09051000: empty description
+undefined category: exit 1 | FAIL 02071400: category 'E(5)' is not defined in Annex 2-A
+base rate not printed for the category: exit 1 | FAIL 01012110: base rate '7%' not printed for category E(0)
+E(3) given the wrong date: exit 1 | FAIL 02071100: outcome does not match category E(3)
+special goods shown as duty free: exit 1 | FAIL 02031100: outcome does not match category SG
+page out of range: exit 1 | FAIL 11051020: page 221 out of range or order
+missing source_doc: exit 1 | FAIL 12116000: missing source_doc
+whole chapter removed: exit 1 | FAIL 7890 rows, expected 7908
+source PDF altered: exit 1 | FAIL source file source/Annex-2-A-General-Notes-and-Schedules-of-Tariff-Commitments.pdf missing or changed since build
