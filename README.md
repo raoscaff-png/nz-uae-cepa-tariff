@@ -1,5 +1,7 @@
 # New Zealand and UAE CEPA: tariff commitments, line by line
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25552487.svg)](https://doi.org/10.5281/zenodo.25552487)
+
 Every tariff commitment in the New Zealand and United Arab Emirates Comprehensive Economic Partnership Agreement (in force 28 August 2025), read from the official annex and put in one table.
 
 - **The UAE's schedule:** 7,908 tariff lines at HS 8 digits, each with its base rate, category, what it ends at and when.
@@ -47,7 +49,7 @@ Compiled by Anil Yadav and RAOSCAFF from the agreement text published by the New
 
 ## How to cite
 
-Yadav, Anil and RAOSCAFF (2026). *New Zealand and UAE CEPA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://github.com/raoscaff-png/nz-uae-cepa-tariff
+Yadav, Anil and RAOSCAFF (2026). *New Zealand and UAE CEPA: tariff commitments, line by line*, version 1.0. RAOSCAFF. https://doi.org/10.5281/zenodo.25552487
 
 ## Licence
 
